@@ -84,8 +84,10 @@ export default function App() {
             <strong>Could not load Vultr data.</strong>
             <p>{error}</p>
             <p className="muted">
-              Set <code>VULTR_API_KEY</code> in a <code>.env</code> file (see{' '}
-              <code>.env.example</code>), then restart with <code>npm run dev</code>.
+              Local: set <code>VULTR_API_KEY</code> in <code>.env</code> and run{' '}
+              <code>npm run dev</code>. Vercel: Project Settings → Environment Variables →{' '}
+              <code>VULTR_API_KEY</code>, then redeploy. Also enable{' '}
+              <strong>Any IPv4</strong> in Vultr API Access ACL.
             </p>
           </div>
         )}

@@ -40,6 +40,16 @@ The API key stays on the local Express server and is never sent to the browser.
 - Bandwidth usage (current / projected / previous month)
 - Full pending charge line items
 
+## Deploy on Vercel
+
+1. Import the GitHub repo in Vercel.
+2. **Settings → Environment Variables** add:
+   - `VULTR_API_KEY` = your Vultr API key (Production + Preview)
+3. Redeploy.
+4. In Vultr **API Access → Access Control List**, enable **Any IPv4** (Vercel outbound IPs change).
+
+Local `.env` is never uploaded. The `/api/overview` serverless function keeps the key on the server.
+
 ## Notes
 
-Your console currently shows about **$0.62** pending on each of the 9 VPN instances (~**$5.58** total instance charges so far this billing period). Exact live numbers come from the Vultr API once your key is configured.
+Pending charges and daily bandwidth come from the Vultr API after your key is configured.
